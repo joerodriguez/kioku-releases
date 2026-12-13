@@ -3,14 +3,14 @@
     <channel>
         <title>Kioku</title>
         <item>
-            <title>0.8.94</title>
-            <pubDate>Wed, 02 Dec 2026 13:49:47 +0000</pubDate>
+            <title>0.8.95</title>
+            <pubDate>Sun, 13 Dec 2026 20:50:31 +0000</pubDate>
             <link>https://github.com/joerodriguez/kioku-releases</link>
-            <sparkle:version>894</sparkle:version>
-            <sparkle:shortVersionString>0.8.94</sparkle:shortVersionString>
+            <sparkle:version>895</sparkle:version>
+            <sparkle:shortVersionString>0.8.95</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/joerodriguez/kioku-releases/releases/download/v0.8.94/Kioku-0.8.94.dmg" length="4660176" type="application/octet-stream" sparkle:edSignature="YaBDWQP/POwERHq4Lnar7IBNzAnYEoAyBfRu6dCJ2w5dDbHupk87SPW17Fnf+cczR+YT9sWCSH8c9Nwixm4EDg=="/>
+            <enclosure url="https://github.com/joerodriguez/kioku-releases/releases/download/v0.8.95/Kioku-0.8.95.dmg" length="4659995" type="application/octet-stream" sparkle:edSignature="tQs1FKLzB8CLwxF2txtUfuRhfAT4Z3HLoW07FP78ppzQAfW68httGwiMlWrwjJvo0f1yb5U9MPSa8qVjh3AZAQ=="/>
         </item>
     </channel>
 </rss>
